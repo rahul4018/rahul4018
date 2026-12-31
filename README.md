@@ -44,3 +44,20 @@ I build **reliable backend systems**, **practical AI/LLM applications**, and **m
 | **[AI Hiring Copilot](https://github.com/rahul4018/ai-hiring-copilot)** | Resume parsing, candidate-to-JD matching, and local LLM insights dashboard | `spaCy` `FastAPI` `PostgreSQL` `Streamlit` `Ollama` |
 | **[Network Threat Detection](https://github.com/rahul4018/lightweight-ai-network-threat-detection)** | Real-time explainable intrusion detection with SHAP & SOC dashboard | `Python` `SHAP` `FastAPI` `ML` |
 | **[Predictive Maintenance (AI4I 2020)](https://github.com/rahul4018/Predictive-Maintenance-AI4I2020)** | EDA, feature engineering, and failure detection models supporting my published paper | `Python` `Jupyter` `ML` |
+| **[Senapransakthi](https://github.com/rahul4018/senapransakthi)** | Full-stack data science & AI app with real-time inference UI | `TypeScript` `ML` `Full-Stack` |
+| **[DOCUMENT-STUDIO](https://github.com/rahul4018/DOCUMENT-STUDIO)** | Organize, convert, OCR scan, and protect PDF & Office documents | `DRF` `React` `TypeScript` `Celery` |
+| **[HRMS](https://github.com/rahul4018/HRMS)** | Employee lifecycle, recruitment, leave, appraisals & payslips system | `Django` `PostgreSQL` `Celery` |
+
+---
+
+### Certifications
+
+- **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional**
+- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate**
+- **Data Science & AI Masters 2025 – From Python to Gen AI**
+
+---
+
+### Let's Connect
+
+Always happy to connect on **Python/Backend engineering**, **practical AI/LLM systems**, **AIOps/MLOps**, or **teaching & technical training**.

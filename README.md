@@ -6,7 +6,6 @@
 
 Bengaluru, India · Open to **Software, AI/LLM, AIOps/MLOps & Technical Trainer** Roles (On-site / Hybrid / Remote)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rahuln.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://rahuln.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rahul--n--in-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-n-in/)
 [![GitHub](https://img.shields.io/badge/GitHub-rahul4018-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahul4018)
 
